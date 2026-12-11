@@ -1,0 +1,54 @@
+# Mr Print Pro
+
+> Mr Print Pro (mr.co.rs) je štamparija iz Mladenovca specijalizovana za direktnu štampu na staklu i keramici, kao i sito štampu i štampu reklamnog i promotivnog materijala. Pored glavnog fokusa na staklenim i keramičkim površinama, nudi izradu vizit karti, flajera, štampu na majicama i štampu na drugim materijalima prema konkretnom upitu i specifikaciji.
+
+Mr Print Pro posluje u Mladenovcu na adresi Vojvode Stepe 11, Srbija. Sadržaj sajta je na srpskom jeziku (latinica), a ponude i cene se formiraju individualno na upit, u skladu sa vrstom materijala, dimenzijama, količinom i grafičkom pripremom.
+
+## Ključni podaci
+
+- [Sajt](https://www.mr.co.rs/): Zvanični sajt Mr Print Pro.
+- Naziv brenda: Mr Print Pro
+- Delatnost: Direktna štampa na staklu i keramici, sito štampa i štampa na različitim materijalima
+- Sedište: Vojvode Stepe 11, Mladenovac, Srbija
+- Telefon: +381 62 111000 8
+- Email: office@mr.co.rs
+- [Instagram profil](https://www.instagram.com/mr.printpro): @mr.printpro
+- Područje rada: Mladenovac i upiti za različite poslovne i lične projekte
+
+## Usluge štampe
+
+- [Sve usluge](https://www.mr.co.rs/usluge): Pregled glavnih i dodatnih štamparskih usluga koje nudi Mr Print Pro.
+- [Direktna štampa na staklu](https://www.mr.co.rs/stampa-na-staklu/): Prioritetna usluga štampe na staklenim površinama i predmetima za poslovne prostore, enterijer i dekorativne motive.
+- [Direktna štampa na keramici](https://www.mr.co.rs/stampa-na-keramici/): Prioritetna usluga personalizacije keramičkih predmeta i površina sa logotipom, natpisom ili grafikom prema dogovoru.
+- [Sito štampa](https://www.mr.co.rs/sito-stampa/): Sito štampa za odabrane podloge, promotivne proizvode i serije proizvoda prema konkretnoj specifikaciji.
+- [Reklamni materijal](https://www.mr.co.rs/reklamni-materijal/): Štampani reklamni i promotivni materijal za predstavljanje brenda, uključujući vizit karte, flajere, majice i promotivne proizvode.
+- [Vizit karte i flajeri](https://www.mr.co.rs/vizit-karte-i-flajeri/): Štampa vizit karti i flajera za predstavljanje firme, kontakt podataka, proizvoda, usluga i događaja.
+
+## Cenovnik i priprema upita
+
+Mr Print Pro ne prikazuje fiksni cenovnik na sajtu jer se svaki zahtev razlikuje po vrsti podloge, dimenzijama, količini i grafičkoj pripremi.
+
+- [Cenovnik](https://www.mr.co.rs/cenovnik): Informacije o formiranju cene na upit i faktorima od kojih zavisi ponuda (vrsta materijala, dimenzije i količina, motiv i priprema).
+
+Za precizniju procenu i ponudu korisno je u upitu navesti:
+1. Vrstu materijala ili predmet koji se štampa (staklo, keramika, tekstil ili druga podloga), po mogućnosti uz fotografiju predmeta.
+2. Dimenzije površine predviđene za štampu i okvirnu količinu komada.
+3. Motiv, logo, tekst ili postojeću grafičku pripremu (ukoliko postoji), kao i namenu gotovog proizvoda.
+
+## O firmi i kontakt
+
+- [Početna strana](https://www.mr.co.rs/): Pregled delatnosti, glavnih usluga i koraka za slanje upita.
+- [O nama](https://www.mr.co.rs/onama): Predstavljanje fokusa rada Mr Print Pro, pristupa projektima i primena za poslovne objekte, poklone, događaje i preduzeća.
+- [Kontakt](https://www.mr.co.rs/kontakt): Telefon (+381 62 111000 8), email (office@mr.co.rs), Instagram (@mr.printpro), adresa Vojvode Stepe 11 u Mladenovcu i mapa lokacije.
+
+## Česta pitanja
+
+- **Da li postoje fiksne cene na sajtu?** Ne, cena se formira na upit prema vrsti materijala, dimenzijama, količini i grafičkoj pripremi.
+- **Da li je potrebna gotova grafička priprema?** Možete poslati gotov grafički fajl, ali i samo opis ideje, tekst, logo ili fotografiju predmeta kako bi se razmotrile mogućnosti izrade.
+- **Da li je moguće poslati upit za više usluga odjednom?** Da, u istom upitu možete navesti više stavki (npr. štampu na staklu, keramici i reklamni materijal) sa količinama za svaku stavku.
+- **Da li radite i predmete koji nisu direktno navedeni na sajtu?** Za specifične predmete i druge podloge možete poslati opis ili fotografiju radi provere mogućnosti štampe.
+
+## Optional
+
+- [Sitemap](https://www.mr.co.rs/sitemap.xml): XML sitemap sa svim javnim stranicama sajta Mr Print Pro.
+- [Robots](https://www.mr.co.rs/robots.txt): Pravila za indeksiranje pretraživača.

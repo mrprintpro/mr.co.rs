@@ -10,7 +10,7 @@ const PORT = 3000;
 const HOST = '0.0.0.0';
 
 app.use((req, res, next) => {
-  const blocked = ['/server.js', '/package.json', '/package-lock.json', '/metadata.json'];
+  const blocked = ['/server.js', '/submit-indexnow.js', '/package.json', '/package-lock.json', '/metadata.json'];
   if (blocked.includes(req.path)) {
     return res.status(404).end();
   }

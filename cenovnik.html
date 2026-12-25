@@ -32,7 +32,51 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
   <link href="style.min.css" rel="stylesheet">
-  
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://mr.co.rs/#business",
+      "name": "Mr Print Pro",
+      "url": "https://mr.co.rs/",
+      "logo": "https://mr.co.rs/images/mr-print-pro-logo.webp",
+      "image": "https://mr.co.rs/images/mr-print-pro-logo.webp",
+      "telephone": "+381621110008",
+      "email": "office@mr.co.rs",
+      "taxID": "115369137",
+      "identifier": [
+        { "@type": "PropertyValue", "name": "PIB", "value": "115369137" },
+        { "@type": "PropertyValue", "name": "MB", "value": "68313023" }
+      ],
+      "sameAs": ["https://www.instagram.com/mr.printpro"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Vojvode Stepe 11",
+        "addressLocality": "Mladenovac",
+        "addressCountry": "RS"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Mladenovac" },
+        { "@type": "Country", "name": "Srbija" }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mr.co.rs/cenovnik#webpage",
+      "url": "https://mr.co.rs/cenovnik",
+      "name": "Cenovnik štampe na staklu i keramici | Mladenovac",
+      "about": { "@id": "https://mr.co.rs/#business" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Početna", "item": "https://mr.co.rs/" },
+        { "@type": "ListItem", "position": 2, "name": "Cenovnik", "item": "https://mr.co.rs/cenovnik" }
+      ]
+    }
+  ]
+}</script>
 </head>
 <body>
 <a class="skip-link" href="#glavni-sadrzaj">Preskoči na sadržaj</a>
@@ -55,11 +99,65 @@
   </nav>
 </header>
 <main id="glavni-sadrzaj">
-  <section class="page-hero"><div class="container"><span class="eyebrow"><span class="eyebrow-line"></span> Cenovnik</span><h1>Cena na upit – prema vašem projektu.</h1><p>Svaki zahtev može da se razlikuje po materijalu, dimenzijama, količini i pripremi za štampu.</p></div></section>
-  <section class="section-pad"><div class="container"><div class="pricing-card mx-auto"><div class="pricing-icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></div><span class="eyebrow">Individualna ponuda</span><h2>Cena se formira na upit</h2><p>Za usluge Mr Print Pro ne prikazujemo fiksne cene na sajtu. Pošaljite nam informacije o željenoj štampi i pripremićemo odgovor u skladu sa dostavljenim detaljima.</p><a class="btn btn-brand btn-lg" href="kontakt">Zatražite cenu <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a></div>
-    <div class="row g-4 mt-5"><div class="col-md-4"><div class="price-factor"><span>01</span><h3>Vrsta materijala</h3><p>Staklo, keramika ili drugi materijal na koji se štampa.</p></div></div><div class="col-md-4"><div class="price-factor"><span>02</span><h3>Dimenzije i količina</h3><p>Veličina površine za štampu i broj komada.</p></div></div><div class="col-md-4"><div class="price-factor"><span>03</span><h3>Motiv i priprema</h3><p>Željeni izgled, dostavljena grafička priprema i detalji izrade.</p></div></div></div>
+  <section class="page-hero"><div class="container"><span class="eyebrow"><span class="eyebrow-line"></span> Cenovnik i ponuda</span><h1>Cenovnik i formiranje ponude za štampu.</h1><p>Individualna procena za B2B, HORECA i ambalažu prema vrsti podloge, tiražu, broju boja i tehničkim zahtevima.</p></div></section>
+  <section class="section-pad"><div class="container"><div class="pricing-card mx-auto"><div class="pricing-icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></div><span class="eyebrow">Individualna ponuda</span><h2>Cena se formira na upit prema projektu</h2><p>Za štampu na staklu, keramici i promotivnom materijalu ne koristimo jedan fiksni cenovnik jer se podloga, priprema, broj boja i serija značajno razlikuju od projekta do projekta.</p><a class="btn btn-brand btn-lg" href="kontakt">Zatražite ponudu <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a></div>
+
+    <div class="mt-5">
+      <div class="section-heading text-center mx-auto mb-4">
+        <span class="eyebrow">Pregled po vrsti štampe</span>
+        <h2>Šta ulazi u procenu za B2B i HORECA projekte</h2>
+        <p>Minimalna količina i okvirni rok izrade potvrđuju se u ponudi na osnovu podloge, pripreme i trenutnog opterećenja radionice.</p>
+      </div>
+      <div class="pricing-table-wrap">
+        <table class="pricing-table">
+          <thead>
+            <tr>
+              <th scope="col">Usluga i namena</th>
+              <th scope="col">Minimalna količina (MOQ)</th>
+              <th scope="col">Rok izrade</th>
+              <th scope="col">Postojanost i napomena</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="stampa-na-staklu/">Direktna štampa na staklu</a><small>Boce, čaše, tegle, ambalaža i staklene površine</small></td>
+              <td>Definiše se po projektu i pripremi za štampu</td>
+              <td>Potvrđuje se u ponudi prema tiražu</td>
+              <td>Navedite uslove korišćenja i pranja (dekorativno ili HORECA)</td>
+            </tr>
+            <tr>
+              <td><a href="stampa-na-keramici/">Direktna štampa na keramici</a><small>Tanjiri, šolje i ugostiteljsko posuđe</small></td>
+              <td>Definiše se po obliku predmeta i broju boja</td>
+              <td>Potvrđuje se u ponudi prema tiražu</td>
+              <td>Za intenzivno ugostiteljsko pranje naglasite u upitu radi izbora postupka</td>
+            </tr>
+            <tr>
+              <td><a href="sito-stampa/">Sito štampa</a><small>Promotivne serije, tekstil i odabrane podloge</small></td>
+              <td>Optimalno za serije zbog pripreme sita</td>
+              <td>Zavisi od broja boja i količine</td>
+              <td>Cena po komadu opada sa većim brojem ponavljanja istog motiva</td>
+            </tr>
+            <tr>
+              <td><a href="reklamni-materijal/">Reklamni materijal</a><small>Majice, promotivni artikli, vizit karte i flajeri</small></td>
+              <td>Prema vrsti artikla i tehnici štampe</td>
+              <td>Potvrđuje se nakon provere pripreme</td>
+              <td>Moguće je objediniti više stavki u jednoj ponudi</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="row g-4 mt-5">
+      <div class="col-md-4"><div class="price-factor"><span>01</span><h3>Vrsta materijala i oblik</h3><p>Ravno ili zakrivljeno staklo, keramika, tekstil ili druga podloga — oblik utiče na pripremu i način štampe.</p></div></div>
+      <div class="col-md-4"><div class="price-factor"><span>02</span><h3>Dimenzije i količina</h3><p>Površina štampe i ukupan broj komada u seriji direktno utiču na jediničnu cenu.</p></div></div>
+      <div class="col-md-4"><div class="price-factor"><span>03</span><h3>Broj boja i motiv</h3><p>Jednobojni logotip ili višebojna grafika menjaju broj prolaza i trošak pripreme.</p></div></div>
+      <div class="col-md-4"><div class="price-factor"><span>04</span><h3>Grafička priprema</h3><p>Vektorski fajlovi ubrzavaju procenu i izradu; ako nemate pripremu, opišite zahtev.</p></div></div>
+      <div class="col-md-4"><div class="price-factor"><span>05</span><h3>Izvor podloge</h3><p>Navedite da li dostavljate sopstvene predmete (boce, tanjire, čaše) ili tražite predlog nabavke.</p></div></div>
+      <div class="col-md-4"><div class="price-factor"><span>06</span><h3>Namena i ponovljene serije</h3><p>HORECA upotreba, otpornost na pranje i plan za ponavljanje serije pomažu da predložimo najbolji postupak.</p></div></div>
+    </div>
   </div></section>
-  <section class="soft-section section-pad"><div class="container text-center"><span class="eyebrow">Brz kontakt</span><h2>Pošaljite nam osnovne informacije</h2><p class="section-intro">U poruci navedite šta želite da odštampate, na kom materijalu, u kojim dimenzijama i količini.</p><a class="btn btn-brand" href="mailto:office@mr.co.rs?subject=Upit%20za%20ponudu%20-%20Mr%20Print%20Pro">office@mr.co.rs <i class="fa-solid fa-envelope ms-2" aria-hidden="true"></i></a></div></section>
+  <section class="soft-section section-pad"><div class="container"><div class="row align-items-center gy-4"><div class="col-lg-7 text-start"><span class="eyebrow">Postojanost i priprema</span><h2>Zašto je važno navesti namenu gotovog proizvoda?</h2><p>Kod štampe na staklu i keramici način učvršćivanja boje i izbor tehnike zavise od podloge i toga kako će se predmet koristiti. Zato u upitu obavezno naglasite da li je proizvod namenjen za dekoraciju, pakovanje, poklon ili svakodnevno ugostiteljsko pranje.</p><p class="mb-0">Na taj način dobijate realnu ponudu i preporuku pre izrade probnih ili serijskih komada.</p></div><div class="col-lg-5 text-lg-end"><a class="btn btn-brand" href="mailto:office@mr.co.rs?subject=Upit%20za%20ponudu%20-%20Mr%20Print%20Pro">Pošaljite specifikaciju mejlom <i class="fa-solid fa-envelope ms-2" aria-hidden="true"></i></a></div></div></div></section>
 
   <!-- EXTRA BUSINESS SECTIONS -->
 

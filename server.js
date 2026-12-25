@@ -14,6 +14,7 @@ app.use((req, res, next) => {
   if (blocked.includes(req.path)) {
     return res.status(404).end();
   }
+  res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload');
   next();
 });
 

@@ -6,7 +6,7 @@ Mr Print Pro posluje u Mladenovcu na adresi Vojvode Stepe 11, Srbija. Sadržaj s
 
 ## Ključni podaci
 
-- [Sajt](https://www.mr.co.rs/): Zvanični sajt Mr Print Pro.
+- [Sajt](https://mr.co.rs/): Zvanični sajt Mr Print Pro.
 - Naziv brenda: Mr Print Pro
 - PIB: 115369137
 - Matični broj (MB): 68313023
@@ -19,18 +19,18 @@ Mr Print Pro posluje u Mladenovcu na adresi Vojvode Stepe 11, Srbija. Sadržaj s
 
 ## Usluge štampe
 
-- [Sve usluge](https://www.mr.co.rs/usluge): Pregled glavnih i dodatnih štamparskih usluga koje nudi Mr Print Pro.
-- [Direktna štampa na staklu](https://www.mr.co.rs/stampa-na-staklu/): Prioritetna usluga štampe na staklenim površinama i predmetima za poslovne prostore, enterijer i dekorativne motive.
-- [Direktna štampa na keramici](https://www.mr.co.rs/stampa-na-keramici/): Prioritetna usluga personalizacije keramičkih predmeta i površina sa logotipom, natpisom ili grafikom prema dogovoru.
-- [Sito štampa](https://www.mr.co.rs/sito-stampa/): Sito štampa za odabrane podloge, promotivne proizvode i serije proizvoda prema konkretnoj specifikaciji.
-- [Reklamni materijal](https://www.mr.co.rs/reklamni-materijal/): Štampani reklamni i promotivni materijal za predstavljanje brenda, uključujući vizit karte, flajere, majice i promotivne proizvode.
-- [Vizit karte i flajeri](https://www.mr.co.rs/vizit-karte-i-flajeri/): Štampa vizit karti i flajera za predstavljanje firme, kontakt podataka, proizvoda, usluga i događaja.
+- [Sve usluge](https://mr.co.rs/usluge): Pregled glavnih i dodatnih štamparskih usluga koje nudi Mr Print Pro.
+- [Direktna štampa na staklu](https://mr.co.rs/stampa-na-staklu/): Prioritetna usluga štampe na staklenim površinama i predmetima za poslovne prostore, enterijer i dekorativne motive.
+- [Direktna štampa na keramici](https://mr.co.rs/stampa-na-keramici/): Prioritetna usluga personalizacije keramičkih predmeta i površina sa logotipom, natpisom ili grafikom prema dogovoru.
+- [Sito štampa](https://mr.co.rs/sito-stampa/): Sito štampa za odabrane podloge, promotivne proizvode i serije proizvoda prema konkretnoj specifikaciji.
+- [Reklamni materijal](https://mr.co.rs/reklamni-materijal/): Štampani reklamni i promotivni materijal za predstavljanje brenda, uključujući vizit karte, flajere, majice i promotivne proizvode.
+- [Vizit karte i flajeri](https://mr.co.rs/vizit-karte-i-flajeri/): Štampa vizit karti i flajera za predstavljanje firme, kontakt podataka, proizvoda, usluga i događaja.
 
 ## Cenovnik i priprema upita
 
 Mr Print Pro ne prikazuje fiksni cenovnik na sajtu jer se svaki zahtev razlikuje po vrsti podloge, dimenzijama, količini i grafičkoj pripremi.
 
-- [Cenovnik](https://www.mr.co.rs/cenovnik): Informacije o formiranju cene na upit i faktorima od kojih zavisi ponuda (vrsta materijala, dimenzije i količina, motiv i priprema).
+- [Cenovnik](https://mr.co.rs/cenovnik): Informacije o formiranju cene na upit i faktorima od kojih zavisi ponuda (vrsta materijala, dimenzije i količina, motiv i priprema).
 
 Za precizniju procenu i ponudu korisno je u upitu navesti:
 1. Vrstu materijala ili predmet koji se štampa (staklo, keramika, tekstil ili druga podloga), po mogućnosti uz fotografiju predmeta.
@@ -39,9 +39,9 @@ Za precizniju procenu i ponudu korisno je u upitu navesti:
 
 ## O firmi i kontakt
 
-- [Početna strana](https://www.mr.co.rs/): Pregled delatnosti, glavnih usluga i koraka za slanje upita.
-- [O nama](https://www.mr.co.rs/onama): Predstavljanje fokusa rada Mr Print Pro, pristupa projektima i primena za poslovne objekte, poklone, događaje i preduzeća.
-- [Kontakt](https://www.mr.co.rs/kontakt): Telefon (+381 62 111000 8), email (office@mr.co.rs), Instagram (@mr.printpro), adresa Vojvode Stepe 11 u Mladenovcu i mapa lokacije.
+- [Početna strana](https://mr.co.rs/): Pregled delatnosti, glavnih usluga i koraka za slanje upita.
+- [O nama](https://mr.co.rs/onama): Predstavljanje fokusa rada Mr Print Pro, pristupa projektima i primena za poslovne objekte, poklone, događaje i preduzeća.
+- [Kontakt](https://mr.co.rs/kontakt): Telefon (+381 62 111000 8), email (office@mr.co.rs), Instagram (@mr.printpro), adresa Vojvode Stepe 11 u Mladenovcu i mapa lokacije.
 
 ## Česta pitanja
 
@@ -52,5 +52,5 @@ Za precizniju procenu i ponudu korisno je u upitu navesti:
 
 ## Optional
 
-- [Sitemap](https://www.mr.co.rs/sitemap.xml): XML sitemap sa svim javnim stranicama sajta Mr Print Pro.
-- [Robots](https://www.mr.co.rs/robots.txt): Pravila za indeksiranje pretraživača.
+- [Sitemap](https://mr.co.rs/sitemap.xml): XML sitemap sa svim javnim stranicama sajta Mr Print Pro.
+- [Robots](https://mr.co.rs/robots.txt): Pravila za indeksiranje pretraživača.

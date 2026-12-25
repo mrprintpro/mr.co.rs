@@ -5,7 +5,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const HOST = 'www.mr.co.rs';
+const HOST = 'mr.co.rs';
 const KEY = 'd9ed350b05414eb4a07759928c5401aa';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const SITEMAP_PATH = path.join(__dirname, 'sitemap.xml');

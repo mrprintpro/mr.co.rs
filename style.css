@@ -935,4 +935,34 @@ h1, h2, h3 {
   border-bottom-color: var(--brand-dark);
 }
 
+/* Video prikaz štampe na beloj keramičkoj šolji */
+.cup-showcase-section {
+  padding: 64px 0;
+  background: var(--white);
+  border-top: 1px solid var(--line);
+}
+.cup-stage.cup-video-frame {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 840 / 640;
+  margin-left: auto;
+  margin-right: auto;
+  background: #f5f4f2;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.cup-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 575.98px) {
+  .cup-showcase-section { padding: 48px 0; }
+  .cup-stage.cup-video-frame { max-width: 340px; }
+}
+
+
 
